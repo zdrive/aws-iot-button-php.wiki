@@ -5,7 +5,10 @@ Uses a Python script for AWS Lambda to send click data from an Amazon AWS IoT bu
 - IoT_Button+WiFi --> AWS_Lambda --> **_PHP/MySQL/HTML_** <-- jQuery  
 
 ## Basic Steps
-1. Set up your Amazon AWS IoT Button: a) register it in AWS; b) connect to your WiFi; and c) import security key
+1. Set up your Amazon AWS IoT Button:  
+  a) register it in AWS;  
+  b) connect to your WiFi; and 
+  c) import security key
 2. Set up PHP / MySQL site and test
 3. Set up AWS Lambda function and test
 4. Connect IoT button to AWS Lambda function and click!
