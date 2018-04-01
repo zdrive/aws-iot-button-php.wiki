@@ -16,7 +16,7 @@ Uses a Python script for AWS Lambda to send click data from an Amazon AWS IoT bu
 ## Details
 - See README.md in each folder:  
   -- The top-level README contains all of the instructions, including Quick Start and Details  
-  -- The README document in each folder contains a subset of instructions specific to that folder  
+  -- README.md in each folder contains a subset of instructions specific to that folder  
   -- For details and clarification, always defer to the top-level README document  
   
 
