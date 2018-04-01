@@ -13,6 +13,11 @@ Uses a Python script for AWS Lambda to send click data from an Amazon AWS IoT bu
 3. Set up AWS Lambda function and test
 4. Connect IoT button to AWS Lambda function and click!
   
+## Required
+1. Amazon AWS Account
+2. AWS IoT Button (or simulator)
+3. Website with PHP and MySQL (any web server O/S)
+  
 ## Details
 - See README.md in each folder:  
   -- The top-level README contains all of the instructions, including Quick Start and Details  
