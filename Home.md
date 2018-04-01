@@ -1,7 +1,7 @@
 # aws-iot-button-php
  
 ## Overview
-![iot-button integration overview](iot-button-integration-overview.jpg)
+- IoT_Button+WiFi --> AWS_Lambda --> **_PHP/MySQL/HTML_** <-- jQuery
  
 ## Basic Steps
 1. Set up your Amazon AWS IoT Button: a) register it in AWS; b) connect to your WiFi; and c) import security key
